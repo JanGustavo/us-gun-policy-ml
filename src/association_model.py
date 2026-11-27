@@ -9,13 +9,15 @@ def fit_within_state(panel):
     """OLS com regras/economia do ano anterior e efeitos fixos estado/ano.
 
     O coeficiente mede associação condicional, não impacto causal.
+    Linhas sem taxa de homicídios (1998 e células suprimidas pelo CDC) não entram
+    como resposta, mas as regras e a economia delas servem de "ano anterior".
     """
     required = {"state", "year", "homicide_rate", "restrictive_records",
                 "permissive_records", "unemployment_rate", "income_per_capita"}
     missing = required - set(panel.columns)
     if missing:
         raise ValueError(f"Colunas ausentes: {sorted(missing)}")
-    if panel.duplicated(["state", "year"]).any() or panel[list(required)].isna().any().any():
+    if panel.duplicated(["state", "year"]).any() or panel[list(required - {"homicide_rate"})].isna().any().any():
         raise ValueError("Painel com chaves duplicadas ou valores ausentes")
 
     data = panel.sort_values(["state", "year"]).reset_index(drop=True)
@@ -25,7 +27,8 @@ def fit_within_state(panel):
                                       "unemployment_rate", "income_per_capita"]].shift(1)
     previous.columns = ["restrictive_previous_year", "permissive_previous_year",
                         "unemployment_previous_year", "income_previous_year_10k"]
-    data = pd.concat([data, previous], axis=1).dropna(subset=previous.columns).reset_index(drop=True)
+    data = pd.concat([data, previous], axis=1)
+    data = data.dropna(subset=[*previous.columns, "homicide_rate"]).reset_index(drop=True)
     core = data[list(previous.columns)].astype(float)
     core["income_previous_year_10k"] /= 10000
     dummies = pd.concat([
@@ -51,7 +54,8 @@ def fit_within_state(panel):
     se = np.sqrt(np.maximum(np.diag(covariance), 0))
     critical = student_t.ppf(0.975, df=groups - 1)
     names = ["intercept", *core.columns, *dummies.columns]
-    result = pd.DataFrame({"term": names, "estimate": beta, "se_cluster": se})
+    result = pd.DataFrame({"term": names, "estimate": beta, "se_cluster": se, "n_obs": n})
     result["ci_low"] = result["estimate"] - critical * result["se_cluster"]
     result["ci_high"] = result["estimate"] + critical * result["se_cluster"]
+    result = result[["term", "estimate", "se_cluster", "ci_low", "ci_high", "n_obs"]]
     return result[result["term"].isin(core.columns)].reset_index(drop=True)

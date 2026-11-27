@@ -7,7 +7,7 @@ from src.association_model import fit_within_state
 
 
 class AssociationModelTests(unittest.TestCase):
-    def test_current_year_law_count_does_not_enter_current_year_outcome(self):
+    def _panel(self):
         rng = np.random.default_rng(8)
         rows = []
         for state in range(50):
@@ -20,11 +20,23 @@ class AssociationModelTests(unittest.TestCase):
                     "unemployment_rate": 3 + rng.normal(0, 0.5),
                     "income_per_capita": 40000 + 200 * state + 500 * (year - 2019) + rng.normal(0, 100),
                 })
-        panel = pd.DataFrame(rows)
+        return pd.DataFrame(rows)
+
+    def test_current_year_law_count_does_not_enter_current_year_outcome(self):
+        panel = self._panel()
         before = fit_within_state(panel)
         panel.loc[panel.year.eq(2024), "restrictive_records"] += 100
         after = fit_within_state(panel)
         np.testing.assert_allclose(before["estimate"], after["estimate"])
+
+    def test_row_without_outcome_still_serves_as_previous_year(self):
+        panel = self._panel()
+        panel.loc[panel.state.eq("State 3") & panel.year.eq(2021), "homicide_rate"] = np.nan
+        before = fit_within_state(panel)
+        self.assertEqual(before["n_obs"].iloc[0], 50 * 5 - 1)
+        panel.loc[panel.state.eq("State 3") & panel.year.eq(2021), "restrictive_records"] += 10
+        after = fit_within_state(panel)
+        self.assertFalse(np.allclose(before["estimate"], after["estimate"]))
 
 
 if __name__ == "__main__":

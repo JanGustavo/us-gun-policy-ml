@@ -2,7 +2,8 @@ import unittest
 
 import pandas as pd
 
-from src.association_data import build_association_table, build_policy_panel, count_rand_records
+from src.association_data import (build_association_table, build_homicide_table,
+                                   build_policy_panel, count_rand_records)
 
 
 class AssociationDataTests(unittest.TestCase):
@@ -34,28 +35,36 @@ class AssociationDataTests(unittest.TestCase):
         self.assertEqual((meio["restrictive_records"], meio["permissive_records"]), (1, 0))
         self.assertEqual((fim["restrictive_records"], fim["permissive_records"]), (1, 1))
 
-    def test_integration_rejects_lost_state_years(self):
-        rows = [(f"State {i}", year) for i in range(50) for year in range(2019, 2025)]
-        cdc = pd.DataFrame(rows, columns=["name", "period"])
-        cdc["rate"] = 5.0
-        cdc["count_sup"] = 100
-        counts = cdc[["name", "period"]].rename(columns={"name": "state", "period": "year"})
+    def _keys(self, years):
+        rows = [(f"State {i}", year) for i in range(50) for year in years]
+        return pd.DataFrame(rows, columns=["state", "year"])
+
+    def _counts(self, years):
+        counts = self._keys(years)
         counts["restrictive_records"] = 1
         counts["permissive_records"] = 1
         counts["total_law_records"] = 2
+        return counts
+
+    def _homicide(self, years):
+        homicide = self._keys(years)
+        homicide["homicide_rate"] = 5.0
+        homicide["homicide_count"] = 100
+        return homicide
+
+    def test_integration_rejects_lost_state_years(self):
+        homicide = self._homicide(range(2019, 2025))
         with self.assertRaisesRegex(ValueError, "Cobertura inesperada"):
-            build_association_table(cdc, counts.iloc[:-1])
+            build_association_table(homicide.iloc[:-1], self._counts(range(2019, 2025)))
+
+    def test_year_before_homicide_series_stays_without_rate(self):
+        result = build_association_table(self._homicide(range(2019, 2025)), self._counts(range(2018, 2025)))
+        self.assertEqual(len(result), 50 * 7)
+        self.assertTrue(result.loc[result.year.eq(2018), "homicide_rate"].isna().all())
+        self.assertTrue(result.loc[result.year.ge(2019), "homicide_rate"].notna().all())
 
     def test_full_panel_rejects_missing_economic_row(self):
-        rows = [(f"State {i}", year) for i in range(50) for year in range(2019, 2025)]
-        cdc = pd.DataFrame(rows, columns=["name", "period"])
-        cdc["rate"] = 5.0
-        cdc["count_sup"] = 100
-        keys = cdc[["name", "period"]].rename(columns={"name": "state", "period": "year"})
-        counts = keys.copy()
-        counts["restrictive_records"] = 1
-        counts["permissive_records"] = 1
-        counts["total_law_records"] = 2
+        keys = self._keys(range(2019, 2025))
         ccw = keys.copy()
         ccw["ccw_permitless"] = 0
         background = keys.copy()
@@ -65,7 +74,30 @@ class AssociationDataTests(unittest.TestCase):
         income = keys.iloc[:-1].copy()
         income["income_per_capita"] = 50000
         with self.assertRaisesRegex(ValueError, "Cobertura incompleta"):
-            build_policy_panel(cdc, counts, ccw, background, unemployment, income)
+            build_policy_panel(self._homicide(range(2019, 2025)), self._counts(range(2019, 2025)),
+                               ccw, background, unemployment, income)
+
+    def test_homicide_table_switches_source_and_removes_terrorism(self):
+        wonder = pd.DataFrame([
+            ["Alabama", 2017, 400, 4_000_000, 10.0, None],
+            ["Alabama", 2018, 300, 4_000_000, 7.5, None],
+            ["Alabama", 2019, 999, 4_000_000, 25.0, None],
+            ["Vermont", 2017, None, None, None, "Suppressed"],
+            ["Vermont", 2018, 12, 600_000, None, "Unreliable"],
+            ["Vermont", 2019, 999, 600_000, 166.5, None],
+        ], columns=["state", "year", "deaths", "population", "crude_rate", "flag"])
+        fpsi = pd.DataFrame([["Alabama", 2019, 9.0, 360], ["Vermont", 2019, 2.0, 12]],
+                            columns=["name", "period", "rate", "count_sup"])
+        terrorism = pd.DataFrame([["Alabama", 2018, 100]], columns=["state", "year", "terrorism_deaths"])
+        result = build_homicide_table(fpsi, wonder, terrorism).set_index(["state", "year"])
+        self.assertEqual(result.loc[("Alabama", 2018), "homicide_count"], 200)
+        self.assertEqual(result.loc[("Alabama", 2018), "homicide_rate"], 5.0)
+        self.assertEqual(result.loc[("Alabama", 2019), "homicide_rate"], 9.0)
+        self.assertEqual(result.loc[("Alabama", 2019), "homicide_source"], "CDC fpsi-y8tj")
+        self.assertTrue(pd.isna(result.loc[("Vermont", 2017), "homicide_rate"]))
+        self.assertIn("suprimido", result.loc[("Vermont", 2017), "homicide_note"])
+        self.assertEqual(result.loc[("Vermont", 2018), "homicide_rate"], 2.0)
+        self.assertIn("menos de 20", result.loc[("Vermont", 2018), "homicide_note"])
 
 
 if __name__ == "__main__":
