@@ -1,5 +1,7 @@
 # Semana 2: revisão, gráficos e resultado
 
+> Este relatório usa o painel 2019–2024. Depois dele ampliamos o período para 1999–2024; os notebooks e as figuras em `reports/figures/` já estão no período novo. O que mudou está em [ampliacao_1999_2024.md](ampliacao_1999_2024.md).
+
 **Pergunta:** os registros de regras estaduais sobre armas da RAND têm relação com a taxa de homicídios nos estados americanos?
 
 **Resposta até aqui:** com os dados de 2019 a 2024, não achamos uma relação clara. O resultado é inconclusivo e não prova nem descarta impacto das leis.
