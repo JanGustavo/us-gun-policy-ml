@@ -1,0 +1,1378 @@
+state,year,income_per_capita
+Alabama,1998,22651
+Alabama,1999,23296
+Alabama,2000,24258
+Alabama,2001,25046
+Alabama,2002,25671
+Alabama,2003,26700
+Alabama,2004,28385
+Alabama,2005,29780
+Alabama,2006,31264
+Alabama,2007,32516
+Alabama,2008,33441
+Alabama,2009,32705
+Alabama,2010,33830
+Alabama,2011,34868
+Alabama,2012,35544
+Alabama,2013,35693
+Alabama,2014,36710
+Alabama,2015,38177
+Alabama,2016,38692
+Alabama,2017,39955
+Alabama,2018,41314
+Alabama,2019,42996
+Alabama,2020,45874
+Alabama,2021,50651
+Alabama,2022,51706
+Alabama,2023,54760
+Alabama,2024,57167
+Alaska,1998,29287
+Alaska,1999,29941
+Alaska,2000,31996
+Alaska,2001,33591
+Alaska,2002,34766
+Alaska,2003,36045
+Alaska,2004,37054
+Alaska,2005,39013
+Alaska,2006,41013
+Alaska,2007,43747
+Alaska,2008,47800
+Alaska,2009,47221
+Alaska,2010,49555
+Alaska,2011,52420
+Alaska,2012,53343
+Alaska,2013,52257
+Alaska,2014,55077
+Alaska,2015,56690
+Alaska,2016,55513
+Alaska,2017,56476
+Alaska,2018,58975
+Alaska,2019,60483
+Alaska,2020,61892
+Alaska,2021,65773
+Alaska,2022,69151
+Alaska,2023,72563
+Alaska,2024,76842
+Arizona,1998,24130
+Arizona,1999,24866
+Arizona,2000,26271
+Arizona,2001,26946
+Arizona,2002,27325
+Arizona,2003,28384
+Arizona,2004,30154
+Arizona,2005,32150
+Arizona,2006,34460
+Arizona,2007,35602
+Arizona,2008,35586
+Arizona,2009,33295
+Arizona,2010,33536
+Arizona,2011,35032
+Arizona,2012,36171
+Arizona,2013,36752
+Arizona,2014,38127
+Arizona,2015,39773
+Arizona,2016,41085
+Arizona,2017,43182
+Arizona,2018,45223
+Arizona,2019,47646
+Arizona,2020,51996
+Arizona,2021,57116
+Arizona,2022,59055
+Arizona,2023,63159
+Arizona,2024,65563
+Arkansas,1998,21203
+Arkansas,1999,21842
+Arkansas,2000,22731
+Arkansas,2001,23841
+Arkansas,2002,24280
+Arkansas,2003,25564
+Arkansas,2004,27024
+Arkansas,2005,28043
+Arkansas,2006,29376
+Arkansas,2007,31036
+Arkansas,2008,32157
+Arkansas,2009,31419
+Arkansas,2010,32231
+Arkansas,2011,34194
+Arkansas,2012,36299
+Arkansas,2013,36296
+Arkansas,2014,38229
+Arkansas,2015,39275
+Arkansas,2016,40188
+Arkansas,2017,41408
+Arkansas,2018,43035
+Arkansas,2019,43745
+Arkansas,2020,47140
+Arkansas,2021,53374
+Arkansas,2022,53718
+Arkansas,2023,56569
+Arkansas,2024,59403
+California,1998,28901
+California,1999,30529
+California,2000,33175
+California,2001,33915
+California,2002,34047
+California,2003,35191
+California,2004,36969
+California,2005,38737
+California,2006,41454
+California,2007,43070
+California,2008,43391
+California,2009,41664
+California,2010,43145
+California,2011,45517
+California,2012,47800
+California,2013,48079
+California,2014,50631
+California,2015,53828
+California,2016,55873
+California,2017,58225
+California,2018,60994
+California,2019,64230
+California,2020,70098
+California,2021,77140
+California,2022,77221
+California,2023,81318
+California,2024,86761
+Colorado,1998,29776
+Colorado,1999,31167
+Colorado,2000,33872
+Colorado,2001,34812
+Colorado,2002,34405
+Colorado,2003,34757
+Colorado,2004,35753
+Colorado,2005,37619
+Colorado,2006,39869
+Colorado,2007,41760
+Colorado,2008,42961
+Colorado,2009,40244
+Colorado,2010,40809
+Colorado,2011,43714
+Colorado,2012,45480
+Colorado,2013,47076
+Colorado,2014,50221
+Colorado,2015,51371
+Colorado,2016,51282
+Colorado,2017,54145
+Colorado,2018,57765
+Colorado,2019,61242
+Colorado,2020,64669
+Colorado,2021,71934
+Colorado,2022,76616
+Colorado,2023,79761
+Colorado,2024,82498
+Connecticut,1998,37638
+Connecticut,1999,39479
+Connecticut,2000,42857
+Connecticut,2001,45032
+Connecticut,2002,44656
+Connecticut,2003,44898
+Connecticut,2004,47098
+Connecticut,2005,49424
+Connecticut,2006,53224
+Connecticut,2007,57112
+Connecticut,2008,60543
+Connecticut,2009,59588
+Connecticut,2010,61395
+Connecticut,2011,62967
+Connecticut,2012,63557
+Connecticut,2013,61999
+Connecticut,2014,64464
+Connecticut,2015,66213
+Connecticut,2016,67543
+Connecticut,2017,69139
+Connecticut,2018,72152
+Connecticut,2019,74167
+Connecticut,2020,76820
+Connecticut,2021,82159
+Connecticut,2022,85378
+Connecticut,2023,91847
+Connecticut,2024,97810
+Delaware,1998,29444
+Delaware,1999,31119
+Delaware,2000,33810
+Delaware,2001,36917
+Delaware,2002,37660
+Delaware,2003,37985
+Delaware,2004,38843
+Delaware,2005,39133
+Delaware,2006,40736
+Delaware,2007,41539
+Delaware,2008,41254
+Delaware,2009,41062
+Delaware,2010,41109
+Delaware,2011,43789
+Delaware,2012,43779
+Delaware,2013,43950
+Delaware,2014,45364
+Delaware,2015,47242
+Delaware,2016,48188
+Delaware,2017,49998
+Delaware,2018,52669
+Delaware,2019,53776
+Delaware,2020,55519
+Delaware,2021,59893
+Delaware,2022,64077
+Delaware,2023,63773
+Delaware,2024,65328
+District of Columbia,1998,38064
+District of Columbia,1999,39679
+District of Columbia,2000,43401
+District of Columbia,2001,44809
+District of Columbia,2002,45124
+District of Columbia,2003,45978
+District of Columbia,2004,49986
+District of Columbia,2005,52686
+District of Columbia,2006,55384
+District of Columbia,2007,59358
+District of Columbia,2008,60609
+District of Columbia,2009,59881
+District of Columbia,2010,62977
+District of Columbia,2011,66793
+District of Columbia,2012,67356
+District of Columbia,2013,66930
+District of Columbia,2014,70395
+District of Columbia,2015,74650
+District of Columbia,2016,77354
+District of Columbia,2017,79409
+District of Columbia,2018,82090
+District of Columbia,2019,83429
+District of Columbia,2020,90449
+District of Columbia,2021,97855
+District of Columbia,2022,100947
+District of Columbia,2023,107332
+District of Columbia,2024,115442
+Florida,1998,26909
+Florida,1999,27662
+Florida,2000,29387
+Florida,2001,30405
+Florida,2002,30815
+Florida,2003,31779
+Florida,2004,33706
+Florida,2005,35736
+Florida,2006,38009
+Florida,2007,39184
+Florida,2008,39185
+Florida,2009,36784
+Florida,2010,38785
+Florida,2011,40439
+Florida,2012,41209
+Florida,2013,40742
+Florida,2014,42877
+Florida,2015,44959
+Florida,2016,45732
+Florida,2017,48450
+Florida,2018,51019
+Florida,2019,53666
+Florida,2020,56600
+Florida,2021,62627
+Florida,2022,65326
+Florida,2023,71123
+Florida,2024,74880
+Georgia,1998,26107
+Georgia,1999,27184
+Georgia,2000,28760
+Georgia,2001,29693
+Georgia,2002,30086
+Georgia,2003,30805
+Georgia,2004,31982
+Georgia,2005,33283
+Georgia,2006,34574
+Georgia,2007,35440
+Georgia,2008,35272
+Georgia,2009,34230
+Georgia,2010,34764
+Georgia,2011,36783
+Georgia,2012,37272
+Georgia,2013,37510
+Georgia,2014,39575
+Georgia,2015,41552
+Georgia,2016,42765
+Georgia,2017,44860
+Georgia,2018,46650
+Georgia,2019,48553
+Georgia,2020,51522
+Georgia,2021,56293
+Georgia,2022,57422
+Georgia,2023,60060
+Georgia,2024,62672
+Hawaii,1998,26625
+Hawaii,1999,27618
+Hawaii,2000,29174
+Hawaii,2001,30178
+Hawaii,2002,31353
+Hawaii,2003,32557
+Hawaii,2004,34336
+Hawaii,2005,36278
+Hawaii,2006,38315
+Hawaii,2007,40301
+Hawaii,2008,41887
+Hawaii,2009,41154
+Hawaii,2010,41512
+Hawaii,2011,42770
+Hawaii,2012,43534
+Hawaii,2013,43561
+Hawaii,2014,45458
+Hawaii,2015,47161
+Hawaii,2016,48570
+Hawaii,2017,50515
+Hawaii,2018,51561
+Hawaii,2019,53949
+Hawaii,2020,57040
+Hawaii,2021,61275
+Hawaii,2022,63312
+Hawaii,2023,67420
+Hawaii,2024,71733
+Idaho,1998,22756
+Idaho,1999,23658
+Idaho,2000,25139
+Idaho,2001,25803
+Idaho,2002,26272
+Idaho,2003,26739
+Idaho,2004,28299
+Idaho,2005,29214
+Idaho,2006,31244
+Idaho,2007,32459
+Idaho,2008,32690
+Idaho,2009,31205
+Idaho,2010,31958
+Idaho,2011,33453
+Idaho,2012,34815
+Idaho,2013,35697
+Idaho,2014,37101
+Idaho,2015,38805
+Idaho,2016,39640
+Idaho,2017,41187
+Idaho,2018,43243
+Idaho,2019,45866
+Idaho,2020,49715
+Idaho,2021,55618
+Idaho,2022,57050
+Idaho,2023,58454
+Idaho,2024,61345
+Illinois,1998,29873
+Illinois,1999,30958
+Illinois,2000,33072
+Illinois,2001,34206
+Illinois,2002,34520
+Illinois,2003,35081
+Illinois,2004,36366
+Illinois,2005,37720
+Illinois,2006,40021
+Illinois,2007,42148
+Illinois,2008,43238
+Illinois,2009,41080
+Illinois,2010,42093
+Illinois,2011,44059
+Illinois,2012,45923
+Illinois,2013,46725
+Illinois,2014,48526
+Illinois,2015,50681
+Illinois,2016,51341
+Illinois,2017,53051
+Illinois,2018,56073
+Illinois,2019,57740
+Illinois,2020,61602
+Illinois,2021,66894
+Illinois,2022,68136
+Illinois,2023,72309
+Illinois,2024,75507
+Indiana,1998,25758
+Indiana,1999,26545
+Indiana,2000,28075
+Indiana,2001,28596
+Indiana,2002,28902
+Indiana,2003,29445
+Indiana,2004,30657
+Indiana,2005,31376
+Indiana,2006,32905
+Indiana,2007,33845
+Indiana,2008,35270
+Indiana,2009,34200
+Indiana,2010,35586
+Indiana,2011,37675
+Indiana,2012,39145
+Indiana,2013,39424
+Indiana,2014,40686
+Indiana,2015,42115
+Indiana,2016,43121
+Indiana,2017,44564
+Indiana,2018,46547
+Indiana,2019,48256
+Indiana,2020,51764
+Indiana,2021,57387
+Indiana,2022,58697
+Indiana,2023,60940
+Indiana,2024,63777
+Iowa,1998,25198
+Iowa,1999,25705
+Iowa,2000,27341
+Iowa,2001,28145
+Iowa,2002,28804
+Iowa,2003,29344
+Iowa,2004,31615
+Iowa,2005,32411
+Iowa,2006,34197
+Iowa,2007,36366
+Iowa,2008,38490
+Iowa,2009,37196
+Iowa,2010,38106
+Iowa,2011,40805
+Iowa,2012,42499
+Iowa,2013,42953
+Iowa,2014,44061
+Iowa,2015,45389
+Iowa,2016,45624
+Iowa,2017,46725
+Iowa,2018,48745
+Iowa,2019,49670
+Iowa,2020,52677
+Iowa,2021,58306
+Iowa,2022,61343
+Iowa,2023,62669
+Iowa,2024,64920
+Kansas,1998,26201
+Kansas,1999,26871
+Kansas,2000,28166
+Kansas,2001,29047
+Kansas,2002,29218
+Kansas,2003,30029
+Kansas,2004,30748
+Kansas,2005,32340
+Kansas,2006,35411
+Kansas,2007,37748
+Kansas,2008,41060
+Kansas,2009,39383
+Kansas,2010,39823
+Kansas,2011,42891
+Kansas,2012,44911
+Kansas,2013,45666
+Kansas,2014,46285
+Kansas,2015,46591
+Kansas,2016,46711
+Kansas,2017,48265
+Kansas,2018,50273
+Kansas,2019,52142
+Kansas,2020,55221
+Kansas,2021,59210
+Kansas,2022,61915
+Kansas,2023,63304
+Kansas,2024,65693
+Kentucky,1998,22433
+Kentucky,1999,23189
+Kentucky,2000,24815
+Kentucky,2001,25564
+Kentucky,2002,26053
+Kentucky,2003,26661
+Kentucky,2004,28030
+Kentucky,2005,29104
+Kentucky,2006,30476
+Kentucky,2007,31529
+Kentucky,2008,32830
+Kentucky,2009,32203
+Kentucky,2010,33199
+Kentucky,2011,34616
+Kentucky,2012,35636
+Kentucky,2013,35762
+Kentucky,2014,37226
+Kentucky,2015,38768
+Kentucky,2016,39319
+Kentucky,2017,40400
+Kentucky,2018,41654
+Kentucky,2019,43464
+Kentucky,2020,47084
+Kentucky,2021,51941
+Kentucky,2022,52599
+Kentucky,2023,55618
+Kentucky,2024,58270
+Louisiana,1998,22265
+Louisiana,1999,22677
+Louisiana,2000,23907
+Louisiana,2001,25630
+Louisiana,2002,26281
+Louisiana,2003,26987
+Louisiana,2004,27983
+Louisiana,2005,29970
+Louisiana,2006,33627
+Louisiana,2007,36208
+Louisiana,2008,38328
+Louisiana,2009,36807
+Louisiana,2010,38077
+Louisiana,2011,38980
+Louisiana,2012,40674
+Louisiana,2013,41009
+Louisiana,2014,42547
+Louisiana,2015,42498
+Louisiana,2016,42145
+Louisiana,2017,43500
+Louisiana,2018,45480
+Louisiana,2019,47029
+Louisiana,2020,50194
+Louisiana,2021,55141
+Louisiana,2022,55328
+Louisiana,2023,58671
+Louisiana,2024,61201
+Maine,1998,24830
+Maine,1999,25793
+Maine,2000,27478
+Maine,2001,28821
+Maine,2002,29546
+Maine,2003,30740
+Maine,2004,32096
+Maine,2005,32684
+Maine,2006,34168
+Maine,2007,35402
+Maine,2008,36960
+Maine,2009,37115
+Maine,2010,38030
+Maine,2011,39516
+Maine,2012,40006
+Maine,2013,39962
+Maine,2014,41131
+Maine,2015,42939
+Maine,2016,44233
+Maine,2017,45901
+Maine,2018,47724
+Maine,2019,49978
+Maine,2020,54326
+Maine,2021,59400
+Maine,2022,61595
+Maine,2023,65138
+Maine,2024,68600
+Maryland,1998,31417
+Maryland,1999,32948
+Maryland,2000,35480
+Maryland,2001,37012
+Maryland,2002,37995
+Maryland,2003,39295
+Maryland,2004,41515
+Maryland,2005,43311
+Maryland,2006,45293
+Maryland,2007,47033
+Maryland,2008,49026
+Maryland,2009,48457
+Maryland,2010,49629
+Maryland,2011,51811
+Maryland,2012,52492
+Maryland,2013,51882
+Maryland,2014,53085
+Maryland,2015,55042
+Maryland,2016,56615
+Maryland,2017,58252
+Maryland,2018,59922
+Maryland,2019,61730
+Maryland,2020,64871
+Maryland,2021,69296
+Maryland,2022,70900
+Maryland,2023,75673
+Maryland,2024,79558
+Massachusetts,1998,32767
+Massachusetts,1999,34767
+Massachusetts,2000,38381
+Massachusetts,2001,39711
+Massachusetts,2002,39419
+Massachusetts,2003,40158
+Massachusetts,2004,42242
+Massachusetts,2005,44061
+Massachusetts,2006,47311
+Massachusetts,2007,49662
+Massachusetts,2008,51546
+Massachusetts,2009,50750
+Massachusetts,2010,52706
+Massachusetts,2011,54758
+Massachusetts,2012,56259
+Massachusetts,2013,56118
+Massachusetts,2014,58132
+Massachusetts,2015,61549
+Massachusetts,2016,63487
+Massachusetts,2017,66079
+Massachusetts,2018,69202
+Massachusetts,2019,72392
+Massachusetts,2020,77608
+Massachusetts,2021,84192
+Massachusetts,2022,85458
+Massachusetts,2023,90713
+Massachusetts,2024,94747
+Michigan,1998,27286
+Michigan,1999,28506
+Michigan,2000,30250
+Michigan,2001,30694
+Michigan,2002,30595
+Michigan,2003,31267
+Michigan,2004,32092
+Michigan,2005,32756
+Michigan,2006,33563
+Michigan,2007,34669
+Michigan,2008,35826
+Michigan,2009,34258
+Michigan,2010,35648
+Michigan,2011,37702
+Michigan,2012,39052
+Michigan,2013,39300
+Michigan,2014,40832
+Michigan,2015,42988
+Michigan,2016,44085
+Michigan,2017,45267
+Michigan,2018,47091
+Michigan,2019,48582
+Michigan,2020,52826
+Michigan,2021,57106
+Michigan,2022,58083
+Michigan,2023,61175
+Michigan,2024,64255
+Minnesota,1998,29141
+Minnesota,1999,30240
+Minnesota,2000,32348
+Minnesota,2001,33417
+Minnesota,2002,33889
+Minnesota,2003,35195
+Minnesota,2004,37084
+Minnesota,2005,37812
+Minnesota,2006,39362
+Minnesota,2007,41325
+Minnesota,2008,42983
+Minnesota,2009,40962
+Minnesota,2010,42530
+Minnesota,2011,45118
+Minnesota,2012,47385
+Minnesota,2013,47399
+Minnesota,2014,49330
+Minnesota,2015,51336
+Minnesota,2016,51966
+Minnesota,2017,53812
+Minnesota,2018,56186
+Minnesota,2019,57889
+Minnesota,2020,61358
+Minnesota,2021,67743
+Minnesota,2022,69471
+Minnesota,2023,72565
+Minnesota,2024,75040
+Mississippi,1998,20173
+Mississippi,1999,20681
+Mississippi,2000,21628
+Mississippi,2001,22806
+Mississippi,2002,23202
+Mississippi,2003,24060
+Mississippi,2004,25287
+Mississippi,2005,26716
+Mississippi,2006,27827
+Mississippi,2007,29432
+Mississippi,2008,30736
+Mississippi,2009,30238
+Mississippi,2010,31238
+Mississippi,2011,32482
+Mississippi,2012,33465
+Mississippi,2013,34000
+Mississippi,2014,34646
+Mississippi,2015,35118
+Mississippi,2016,35653
+Mississippi,2017,36590
+Mississippi,2018,37637
+Mississippi,2019,39157
+Mississippi,2020,42478
+Mississippi,2021,47072
+Mississippi,2022,47071
+Mississippi,2023,49698
+Mississippi,2024,51611
+Missouri,1998,25506
+Missouri,1999,26281
+Missouri,2000,27857
+Missouri,2001,28634
+Missouri,2002,29144
+Missouri,2003,30054
+Missouri,2004,31396
+Missouri,2005,32256
+Missouri,2006,33860
+Missouri,2007,35228
+Missouri,2008,37124
+Missouri,2009,36309
+Missouri,2010,36988
+Missouri,2011,38406
+Missouri,2012,39984
+Missouri,2013,40119
+Missouri,2014,41373
+Missouri,2015,42671
+Missouri,2016,43819
+Missouri,2017,44772
+Missouri,2018,46672
+Missouri,2019,48422
+Missouri,2020,52203
+Missouri,2021,56916
+Missouri,2022,58528
+Missouri,2023,63466
+Missouri,2024,66746
+Montana,1998,21431
+Montana,1999,21723
+Montana,2000,22982
+Montana,2001,23910
+Montana,2002,24516
+Montana,2003,26114
+Montana,2004,28034
+Montana,2005,29839
+Montana,2006,31870
+Montana,2007,33841
+Montana,2008,35569
+Montana,2009,34489
+Montana,2010,36015
+Montana,2011,38165
+Montana,2012,40228
+Montana,2013,40151
+Montana,2014,41858
+Montana,2015,43102
+Montana,2016,43308
+Montana,2017,45374
+Montana,2018,47211
+Montana,2019,49657
+Montana,2020,53575
+Montana,2021,59263
+Montana,2022,62101
+Montana,2023,65336
+Montana,2024,68809
+Nebraska,1998,26387
+Nebraska,1999,27467
+Nebraska,2000,28924
+Nebraska,2001,30184
+Nebraska,2002,30553
+Nebraska,2003,32268
+Nebraska,2004,33496
+Nebraska,2005,34401
+Nebraska,2006,35718
+Nebraska,2007,38184
+Nebraska,2008,40291
+Nebraska,2009,39432
+Nebraska,2010,41097
+Nebraska,2011,45615
+Nebraska,2012,46390
+Nebraska,2013,45915
+Nebraska,2014,48189
+Nebraska,2015,49709
+Nebraska,2016,48687
+Nebraska,2017,49530
+Nebraska,2018,51438
+Nebraska,2019,53519
+Nebraska,2020,56928
+Nebraska,2021,63744
+Nebraska,2022,66452
+Nebraska,2023,71114
+Nebraska,2024,72368
+Nevada,1998,29256
+Nevada,1999,30301
+Nevada,2000,31858
+Nevada,2001,32418
+Nevada,2002,32180
+Nevada,2003,33136
+Nevada,2004,35173
+Nevada,2005,37907
+Nevada,2006,39437
+Nevada,2007,39870
+Nevada,2008,38640
+Nevada,2009,36141
+Nevada,2010,37312
+Nevada,2011,38621
+Nevada,2012,39706
+Nevada,2013,39356
+Nevada,2014,41150
+Nevada,2015,43821
+Nevada,2016,44734
+Nevada,2017,47008
+Nevada,2018,49307
+Nevada,2019,51962
+Nevada,2020,54708
+Nevada,2021,61082
+Nevada,2022,62732
+Nevada,2023,67120
+Nevada,2024,70490
+New Hampshire,1998,30348
+New Hampshire,1999,31857
+New Hampshire,2000,35323
+New Hampshire,2001,36782
+New Hampshire,2002,37013
+New Hampshire,2003,37374
+New Hampshire,2004,39324
+New Hampshire,2005,40404
+New Hampshire,2006,42866
+New Hampshire,2007,44422
+New Hampshire,2008,45713
+New Hampshire,2009,45123
+New Hampshire,2010,46988
+New Hampshire,2011,49092
+New Hampshire,2012,50718
+New Hampshire,2013,50418
+New Hampshire,2014,51961
+New Hampshire,2015,54119
+New Hampshire,2016,55622
+New Hampshire,2017,57826
+New Hampshire,2018,60267
+New Hampshire,2019,63840
+New Hampshire,2020,67448
+New Hampshire,2021,73868
+New Hampshire,2022,75187
+New Hampshire,2023,79646
+New Hampshire,2024,84302
+New Jersey,1998,34580
+New Jersey,1999,35854
+New Jersey,2000,39095
+New Jersey,2001,40189
+New Jersey,2002,40454
+New Jersey,2003,41167
+New Jersey,2004,42825
+New Jersey,2005,44238
+New Jersey,2006,47366
+New Jersey,2007,50133
+New Jersey,2008,51606
+New Jersey,2009,49838
+New Jersey,2010,50975
+New Jersey,2011,52871
+New Jersey,2012,54249
+New Jersey,2013,54381
+New Jersey,2014,56384
+New Jersey,2015,58424
+New Jersey,2016,59791
+New Jersey,2017,61717
+New Jersey,2018,64213
+New Jersey,2019,67532
+New Jersey,2020,70476
+New Jersey,2021,76391
+New Jersey,2022,77470
+New Jersey,2023,81654
+New Jersey,2024,85526
+New Mexico,1998,21318
+New Mexico,1999,21523
+New Mexico,2000,23019
+New Mexico,2001,24545
+New Mexico,2002,25237
+New Mexico,2003,26108
+New Mexico,2004,27366
+New Mexico,2005,28744
+New Mexico,2006,30433
+New Mexico,2007,31780
+New Mexico,2008,33552
+New Mexico,2009,32910
+New Mexico,2010,33674
+New Mexico,2011,35084
+New Mexico,2012,35705
+New Mexico,2013,34868
+New Mexico,2014,36889
+New Mexico,2015,37763
+New Mexico,2016,38485
+New Mexico,2017,39203
+New Mexico,2018,40982
+New Mexico,2019,43234
+New Mexico,2020,46574
+New Mexico,2021,50885
+New Mexico,2022,53170
+New Mexico,2023,55338
+New Mexico,2024,58447
+New York,1998,31995
+New York,1999,33641
+New York,2000,35955
+New York,2001,37176
+New York,2002,36972
+New York,2003,37420
+New York,2004,39093
+New York,2005,40645
+New York,2006,43760
+New York,2007,47020
+New York,2008,47909
+New York,2009,46936
+New York,2010,48580
+New York,2011,50775
+New York,2012,52628
+New York,2013,52877
+New York,2014,54508
+New York,2015,56604
+New York,2016,58396
+New York,2017,62201
+New York,2018,64224
+New York,2019,66455
+New York,2020,70349
+New York,2021,76446
+New York,2022,77434
+New York,2023,82530
+New York,2024,86835
+North Carolina,1998,25385
+North Carolina,1999,26158
+North Carolina,2000,27410
+North Carolina,2001,27782
+North Carolina,2002,27856
+North Carolina,2003,28709
+North Carolina,2004,30586
+North Carolina,2005,32209
+North Carolina,2006,34189
+North Carolina,2007,35960
+North Carolina,2008,37772
+North Carolina,2009,35933
+North Carolina,2010,35867
+North Carolina,2011,36842
+North Carolina,2012,38895
+North Carolina,2013,38092
+North Carolina,2014,39888
+North Carolina,2015,41645
+North Carolina,2016,42607
+North Carolina,2017,44228
+North Carolina,2018,46057
+North Carolina,2019,48384
+North Carolina,2020,51824
+North Carolina,2021,57247
+North Carolina,2022,59123
+North Carolina,2023,61953
+North Carolina,2024,65247
+North Dakota,1998,23286
+North Dakota,1999,23683
+North Dakota,2000,25842
+North Dakota,2001,26493
+North Dakota,2002,27197
+North Dakota,2003,29663
+North Dakota,2004,29984
+North Dakota,2005,31731
+North Dakota,2006,33120
+North Dakota,2007,36501
+North Dakota,2008,40973
+North Dakota,2009,40177
+North Dakota,2010,44072
+North Dakota,2011,48866
+North Dakota,2012,56047
+North Dakota,2013,54328
+North Dakota,2014,56632
+North Dakota,2015,52955
+North Dakota,2016,51280
+North Dakota,2017,51811
+North Dakota,2018,55157
+North Dakota,2019,56640
+North Dakota,2020,60434
+North Dakota,2021,66165
+North Dakota,2022,71081
+North Dakota,2023,72066
+North Dakota,2024,73125
+Ohio,1998,26388
+Ohio,1999,27119
+Ohio,2000,28496
+Ohio,2001,29261
+Ohio,2002,29669
+Ohio,2003,30471
+Ohio,2004,31588
+Ohio,2005,32419
+Ohio,2006,33976
+Ohio,2007,35371
+Ohio,2008,36654
+Ohio,2009,35604
+Ohio,2010,36596
+Ohio,2011,38940
+Ohio,2012,40293
+Ohio,2013,40767
+Ohio,2014,42290
+Ohio,2015,43812
+Ohio,2016,44583
+Ohio,2017,46120
+Ohio,2018,47825
+Ohio,2019,49399
+Ohio,2020,52855
+Ohio,2021,57558
+Ohio,2022,58387
+Ohio,2023,61623
+Ohio,2024,64569
+Oklahoma,1998,22009
+Oklahoma,1999,22390
+Oklahoma,2000,24124
+Oklahoma,2001,25557
+Oklahoma,2002,25999
+Oklahoma,2003,27184
+Oklahoma,2004,29194
+Oklahoma,2005,31699
+Oklahoma,2006,34650
+Oklahoma,2007,35493
+Oklahoma,2008,39154
+Oklahoma,2009,35840
+Oklahoma,2010,37167
+Oklahoma,2011,39703
+Oklahoma,2012,41910
+Oklahoma,2013,43611
+Oklahoma,2014,45883
+Oklahoma,2015,44276
+Oklahoma,2016,42047
+Oklahoma,2017,43864
+Oklahoma,2018,46020
+Oklahoma,2019,48163
+Oklahoma,2020,49993
+Oklahoma,2021,54630
+Oklahoma,2022,57944
+Oklahoma,2023,60437
+Oklahoma,2024,63133
+Oregon,1998,25915
+Oregon,1999,26498
+Oregon,2000,28257
+Oregon,2001,28774
+Oregon,2002,28759
+Oregon,2003,29523
+Oregon,2004,30980
+Oregon,2005,32125
+Oregon,2006,34488
+Oregon,2007,35624
+Oregon,2008,36856
+Oregon,2009,35287
+Oregon,2010,35941
+Oregon,2011,37531
+Oregon,2012,39127
+Oregon,2013,39460
+Oregon,2014,41645
+Oregon,2015,44156
+Oregon,2016,45458
+Oregon,2017,47556
+Oregon,2018,50198
+Oregon,2019,52182
+Oregon,2020,56655
+Oregon,2021,62668
+Oregon,2022,63702
+Oregon,2023,66911
+Oregon,2024,70225
+Pennsylvania,1998,27309
+Pennsylvania,1999,28416
+Pennsylvania,2000,30339
+Pennsylvania,2001,31563
+Pennsylvania,2002,32084
+Pennsylvania,2003,33066
+Pennsylvania,2004,34860
+Pennsylvania,2005,36173
+Pennsylvania,2006,37803
+Pennsylvania,2007,40008
+Pennsylvania,2008,41467
+Pennsylvania,2009,40446
+Pennsylvania,2010,42099
+Pennsylvania,2011,44120
+Pennsylvania,2012,45638
+Pennsylvania,2013,45904
+Pennsylvania,2014,47470
+Pennsylvania,2015,49294
+Pennsylvania,2016,50575
+Pennsylvania,2017,51887
+Pennsylvania,2018,54468
+Pennsylvania,2019,56142
+Pennsylvania,2020,60285
+Pennsylvania,2021,64033
+Pennsylvania,2022,65239
+Pennsylvania,2023,68474
+Pennsylvania,2024,71486
+Rhode Island,1998,27493
+Rhode Island,1999,28432
+Rhode Island,2000,30350
+Rhode Island,2001,31795
+Rhode Island,2002,32801
+Rhode Island,2003,34256
+Rhode Island,2004,35867
+Rhode Island,2005,36746
+Rhode Island,2006,38719
+Rhode Island,2007,40608
+Rhode Island,2008,41487
+Rhode Island,2009,40554
+Rhode Island,2010,42591
+Rhode Island,2011,44056
+Rhode Island,2012,45263
+Rhode Island,2013,45071
+Rhode Island,2014,46608
+Rhode Island,2015,48037
+Rhode Island,2016,48503
+Rhode Island,2017,50400
+Rhode Island,2018,52118
+Rhode Island,2019,55110
+Rhode Island,2020,59267
+Rhode Island,2021,63115
+Rhode Island,2022,64547
+Rhode Island,2023,68463
+Rhode Island,2024,72004
+South Carolina,1998,22900
+South Carolina,1999,23687
+South Carolina,2000,25025
+South Carolina,2001,25644
+South Carolina,2002,26122
+South Carolina,2003,26792
+South Carolina,2004,27892
+South Carolina,2005,29136
+South Carolina,2006,30789
+South Carolina,2007,32190
+South Carolina,2008,33110
+South Carolina,2009,31989
+South Carolina,2010,32773
+South Carolina,2011,34435
+South Carolina,2012,35833
+South Carolina,2013,35948
+South Carolina,2014,37777
+South Carolina,2015,39618
+South Carolina,2016,40769
+South Carolina,2017,42399
+South Carolina,2018,43831
+South Carolina,2019,46165
+South Carolina,2020,48779
+South Carolina,2021,53415
+South Carolina,2022,54558
+South Carolina,2023,57815
+South Carolina,2024,60724
+South Dakota,1998,24265
+South Dakota,1999,25251
+South Dakota,2000,26727
+South Dakota,2001,27563
+South Dakota,2002,27497
+South Dakota,2003,29883
+South Dakota,2004,31871
+South Dakota,2005,33534
+South Dakota,2006,34983
+South Dakota,2007,38330
+South Dakota,2008,40891
+South Dakota,2009,39423
+South Dakota,2010,41255
+South Dakota,2011,44503
+South Dakota,2012,44961
+South Dakota,2013,44949
+South Dakota,2014,46687
+South Dakota,2015,48273
+South Dakota,2016,48255
+South Dakota,2017,49380
+South Dakota,2018,51541
+South Dakota,2019,54378
+South Dakota,2020,59554
+South Dakota,2021,67095
+South Dakota,2022,69215
+South Dakota,2023,72735
+South Dakota,2024,74490
+Tennessee,1998,25091
+Tennessee,1999,25756
+Tennessee,2000,26998
+Tennessee,2001,27496
+Tennessee,2002,28102
+Tennessee,2003,29059
+Tennessee,2004,30435
+Tennessee,2005,31410
+Tennessee,2006,32878
+Tennessee,2007,33963
+Tennessee,2008,34954
+Tennessee,2009,34432
+Tennessee,2010,35818
+Tennessee,2011,37706
+Tennessee,2012,39089
+Tennessee,2013,39108
+Tennessee,2014,40235
+Tennessee,2015,41945
+Tennessee,2016,42944
+Tennessee,2017,44410
+Tennessee,2018,46452
+Tennessee,2019,48908
+Tennessee,2020,51977
+Tennessee,2021,57725
+Tennessee,2022,59044
+Tennessee,2023,62975
+Tennessee,2024,66188
+Texas,1998,25543
+Texas,1999,26452
+Texas,2000,28253
+Texas,2001,29601
+Texas,2002,29481
+Texas,2003,30176
+Texas,2004,31097
+Texas,2005,33136
+Texas,2006,35422
+Texas,2007,36879
+Texas,2008,39841
+Texas,2009,37244
+Texas,2010,38925
+Texas,2011,41954
+Texas,2012,43880
+Texas,2013,44415
+Texas,2014,46758
+Texas,2015,46778
+Texas,2016,45880
+Texas,2017,48535
+Texas,2018,51359
+Texas,2019,53283
+Texas,2020,54838
+Texas,2021,60451
+Texas,2022,63783
+Texas,2023,67836
+Texas,2024,70185
+Utah,1998,22207
+Utah,1999,22995
+Utah,2000,24162
+Utah,2001,24867
+Utah,2002,25167
+Utah,2003,25749
+Utah,2004,26980
+Utah,2005,28751
+Utah,2006,31107
+Utah,2007,32924
+Utah,2008,33784
+Utah,2009,31779
+Utah,2010,32007
+Utah,2011,33976
+Utah,2012,35581
+Utah,2013,36058
+Utah,2014,37578
+Utah,2015,39833
+Utah,2016,41242
+Utah,2017,42976
+Utah,2018,45403
+Utah,2019,48077
+Utah,2020,51679
+Utah,2021,58272
+Utah,2022,60636
+Utah,2023,63838
+Utah,2024,67447
+Vermont,1998,25747
+Vermont,1999,27000
+Vermont,2000,29002
+Vermont,2001,30704
+Vermont,2002,31194
+Vermont,2003,32282
+Vermont,2004,33955
+Vermont,2005,34573
+Vermont,2006,36609
+Vermont,2007,38595
+Vermont,2008,40774
+Vermont,2009,40355
+Vermont,2010,41488
+Vermont,2011,43751
+Vermont,2012,44854
+Vermont,2013,45291
+Vermont,2014,46889
+Vermont,2015,48110
+Vermont,2016,48819
+Vermont,2017,50000
+Vermont,2018,51680
+Vermont,2019,54269
+Vermont,2020,58151
+Vermont,2021,61130
+Vermont,2022,63816
+Vermont,2023,68374
+Vermont,2024,72292
+Virginia,1998,28965
+Virginia,1999,30574
+Virginia,2000,32631
+Virginia,2001,33940
+Virginia,2002,34495
+Virginia,2003,36151
+Virginia,2004,38082
+Virginia,2005,40027
+Virginia,2006,42164
+Virginia,2007,44020
+Virginia,2008,45383
+Virginia,2009,44092
+Virginia,2010,45442
+Virginia,2011,47561
+Virginia,2012,49047
+Virginia,2013,48193
+Virginia,2014,49755
+Virginia,2015,51611
+Virginia,2016,52650
+Virginia,2017,54371
+Virginia,2018,56124
+Virginia,2019,58356
+Virginia,2020,61446
+Virginia,2021,67220
+Virginia,2022,69571
+Virginia,2023,74000
+Virginia,2024,77492
+Washington,1998,29355
+Washington,1999,30786
+Washington,2000,32538
+Washington,2001,32986
+Washington,2002,33222
+Washington,2003,34267
+Washington,2004,36309
+Washington,2005,37202
+Washington,2006,39744
+Washington,2007,42524
+Washington,2008,44098
+Washington,2009,41685
+Washington,2010,42337
+Washington,2011,44291
+Washington,2012,47064
+Washington,2013,47460
+Washington,2014,50275
+Washington,2015,52423
+Washington,2016,54310
+Washington,2017,56814
+Washington,2018,59838
+Washington,2019,63445
+Washington,2020,67684
+Washington,2021,73985
+Washington,2022,76124
+Washington,2023,81234
+Washington,2024,85192
+West Virginia,1998,20451
+West Virginia,1999,21017
+West Virginia,2000,22275
+West Virginia,2001,23731
+West Virginia,2002,24506
+West Virginia,2003,24804
+West Virginia,2004,25628
+West Virginia,2005,26836
+West Virginia,2006,28528
+West Virginia,2007,29544
+West Virginia,2008,31494
+West Virginia,2009,31638
+West Virginia,2010,32619
+West Virginia,2011,34457
+West Virginia,2012,35191
+West Virginia,2013,35051
+West Virginia,2014,36201
+West Virginia,2015,37031
+West Virginia,2016,37040
+West Virginia,2017,38807
+West Virginia,2018,40964
+West Virginia,2019,42581
+West Virginia,2020,44864
+West Virginia,2021,48875
+West Virginia,2022,50112
+West Virginia,2023,52526
+West Virginia,2024,54970
+Wisconsin,1998,27018
+Wisconsin,1999,27892
+Wisconsin,2000,29493
+Wisconsin,2001,30812
+Wisconsin,2002,31406
+Wisconsin,2003,32084
+Wisconsin,2004,33319
+Wisconsin,2005,34218
+Wisconsin,2006,36047
+Wisconsin,2007,37522
+Wisconsin,2008,38857
+Wisconsin,2009,38149
+Wisconsin,2010,39065
+Wisconsin,2011,41083
+Wisconsin,2012,42651
+Wisconsin,2013,42695
+Wisconsin,2014,44164
+Wisconsin,2015,45933
+Wisconsin,2016,46598
+Wisconsin,2017,48311
+Wisconsin,2018,50519
+Wisconsin,2019,52369
+Wisconsin,2020,55496
+Wisconsin,2021,60714
+Wisconsin,2022,61832
+Wisconsin,2023,64945
+Wisconsin,2024,68240
+Wyoming,1998,25704
+Wyoming,1999,27404
+Wyoming,2000,29426
+Wyoming,2001,31215
+Wyoming,2002,31810
+Wyoming,2003,33642
+Wyoming,2004,35921
+Wyoming,2005,38907
+Wyoming,2006,43805
+Wyoming,2007,45634
+Wyoming,2008,49451
+Wyoming,2009,44488
+Wyoming,2010,46378
+Wyoming,2011,50610
+Wyoming,2012,53581
+Wyoming,2013,52824
+Wyoming,2014,56247
+Wyoming,2015,56122
+Wyoming,2016,53424
+Wyoming,2017,56383
+Wyoming,2018,59204
+Wyoming,2019,61865
+Wyoming,2020,65107
+Wyoming,2021,71512
+Wyoming,2022,77800
+Wyoming,2023,83470
+Wyoming,2024,88089

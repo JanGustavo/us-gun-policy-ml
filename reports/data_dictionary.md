@@ -2,14 +2,17 @@
 
 ## Base principal da AV2: relação entre regras e homicídios
 
-O fluxo atual gera `data/processed/us_gun_policy_panel_2019_2024.csv` com **300 linhas e 15 colunas**, uma por estado e ano (50 estados × 2019–2024). O notebook 05 integra CDC, RAND, BLS e BEA pelo mesmo estado e ano. O antigo arquivo `us_gun_policy_association_2019_2024.csv` de 7 colunas foi uma etapa intermediária local e não é a entrada do notebook 06 atual.
+O fluxo atual gera `data/processed/us_gun_policy_panel_1998_2024.csv` com **1.350 linhas e 16 colunas**, uma por estado e ano (50 estados × 1998–2024). O notebook 05 integra CDC, RAND, BLS e BEA pelo mesmo estado e ano. Até a semana 2 o painel ia só de 2019 a 2024 (`us_gun_policy_panel_2019_2024.csv`, 300 linhas e 15 colunas).
+
+A taxa de homicídios começa em 1999. A linha de 1998 existe só para dar ao modelo as regras e a economia do "ano anterior" de 1999, então a taxa dela fica vazia. Também ficam sem taxa 11 estado-anos que o CDC suprime por terem de 1 a 9 mortes (New Hampshire 2002; North Dakota 2001, 2002 e 2008; Vermont 2002 e 2009 a 2012; Wyoming 2006 e 2010). Ao todo, 1.289 linhas têm taxa.
 
 | Coluna | Significado |
 | --- | --- |
 | `state` | Estado americano; Washington, D.C., não entra. |
 | `year` | Ano de referência. |
-| `homicide_rate` | Taxa de homicídios totais por 100 mil habitantes, do CDC. |
+| `homicide_rate` | Taxa de homicídios totais por 100 mil habitantes, do CDC. Vazia em 1998 e nas células suprimidas. |
 | `homicide_count` | Número de homicídios totais, do CDC; mantido como contexto. |
+| `homicide_note` | Observação sobre a taxa: `suprimido pelo CDC (1 a 9 mortes)`, `menos de 20 mortes (taxa instável)` ou `sem as mortes de 11/09/2001`. Vazia nas demais linhas. |
 | `restrictive_records` | Quantidade de `Law ID` da RAND classificados como `Restrictive` e vigentes em 31/12. |
 | `permissive_records` | Quantidade de `Law ID` classificados como `Permissive` e vigentes em 31/12. |
 | `total_law_records` | Soma das duas contagens anteriores. |
@@ -19,6 +22,25 @@ O fluxo atual gera `data/processed/us_gun_policy_panel_2019_2024.csv` com **300 
 | `income_per_capita` | Renda pessoal anual por habitante, nominal, do BEA. |
 
 Para contar, usamos registros `Implement` ou `Modify` com data inicial até 31/12 e sem substituição nessa data. Excluímos `Repeal` e `See note`. A unidade é **registro da RAND**, não lei aprovada distinta. A contagem mistura temas jurídicos diferentes; por isso, a soma total sozinha não mede quão restritivo é um estado. O notebook 06 usa as contagens, o desemprego e a renda do **ano anterior** para relacioná-los à taxa do ano seguinte. É uma análise de associação, sem conclusão causal.
+
+## Fontes do painel 1998–2024
+
+| Dado | Anos | Arquivo de entrada | Como foi obtido |
+| --- | --- | --- | --- |
+| Homicídios (CDC WONDER) | 1999–2018 (o arquivo vai até 2020) | `reports/attachments/cdc_wonder_homicides_1999_2020.csv` | Exportado à mão em <https://wonder.cdc.gov>, base *Underlying Cause of Death, 1999-2020* (D76). Agrupado por estado e ano; causa pela lista ICD-10 113, item `#Assault (homicide) (*U01-*U02,X85-Y09,Y87.1)`; taxa bruta. O WONDER não libera dados por estado pela API, por isso o arquivo fica no repositório. |
+| Terrorismo em 2001 (CDC WONDER) | 2001 | `reports/attachments/cdc_wonder_terrorism_2001.csv` | Mesma base, capítulo ICD-10 `U00-U99` (no período, só os códigos de terrorismo *U01-*U03). Estados com menos de 10 mortes aparecem suprimidos e não são descontados. |
+| Homicídios (CDC fpsi-y8tj) | 2019–2024 | `data/raw/cdc_homicides_2019_2024.csv` | Baixado pela API no notebook 01, como antes. |
+| Desemprego (BLS LAUS) | 1998–2024 | `reports/attachments/fred_bls_unemployment_1998_2024.csv` | Médias anuais do BLS copiadas das tabelas do FRED (séries `LAUST{código do estado}0000000000003A`). O notebook 03 usa o bruto do BLS quando ele está na máquina. |
+| Renda per capita (BEA SAINC1) | 1998–2024 | `reports/attachments/fred_bea_income_per_capita_1998_2024.csv` | *Per capita personal income* do BEA copiada das tabelas do FRED (séries `{sigla}PCPI`). O notebook 04 usa o bruto do BEA quando ele está na máquina e tem todos os anos. |
+| Regras (RAND) | 1998–2024 | `reports/attachments/TL-A243-2-v4 State Firearm Law Database 6.0.xlsx` | Mesma planilha de antes. |
+
+Decisões tomadas ao juntar as fontes de homicídios:
+
+- **Troca de fonte em 2019.** As duas tabelas têm 2019 e 2020. O número de mortes é igual nos dois anos; a taxa de 2019 também é igual, mas a de 2020 difere até 0,3 ponto porque o WONDER usa outra estimativa de população. Usamos o WONDER até 2018 e a `fpsi-y8tj` a partir de 2019.
+- **Taxa recalculada.** Até 2018 a taxa é mortes ÷ população × 100 mil, arredondada em uma casa. É a mesma conta do WONDER (dá o mesmo valor em todas as linhas em que ele mostra a taxa) e cobre as 71 linhas com menos de 20 mortes, em que o WONDER esconde a taxa por considerá-la instável.
+- **11 de setembro.** O WONDER conta essas mortes como homicídio (*U01). Tiramos as mortes por terrorismo de 2001 em nove estados (Nova York, Nova Jersey, Virgínia, Massachusetts, Connecticut, Maryland, Califórnia, Pensilvânia e Illinois). Sem isso, a taxa de Nova York em 2001 seria 14,8 em vez de 5,5.
+- **Por que 1999.** O WONDER com ICD-10 começa em 1999. Antes disso a causa de morte usava a CID-9, com códigos diferentes, e a série teria uma quebra no meio.
+- **Regras de uso do WONDER.** Os dados servem só para análise estatística. Não publicamos contagens de 1 a 9 mortes nem taxas calculadas a partir delas; essas células ficam vazias.
 
 ## Datasets e experimento anterior de previsão
 
@@ -30,7 +52,7 @@ Este arquivo explica o que cada coluna representa. Ele é mais detalhado que o R
 **Dataset:** Mapping Injury, Overdose, and Violence - State  
 **Link:** <https://data.cdc.gov/d/fpsi-y8tj>  
 **Unidade de análise desejada:** Estado e ano  
-**Situação:** Coleta concluída e estrutura validada para 2019–2024.
+**Situação:** Coleta concluída e estrutura validada para 2019–2024. Os anos de 1999 a 2018 vêm do CDC WONDER (ver "Fontes do painel 1998–2024").
 
 ### Variáveis planejadas
 
@@ -99,8 +121,8 @@ A cobertura temporal foi confirmada de 2019 a 2024, com registros dos 50 estados
 ## Dataset 02: Legislação de porte oculto (RAND)
 
 **Fonte:** RAND State Firearm Law Database 6.0  
-**Período:** 2019 a 2024  
-**Arquivo processado:** `data/processed/rand_ccw_2019_2024.csv`  
+**Período:** 1998 a 2024 (2019 a 2024 até a semana 2)  
+**Arquivo processado:** `data/processed/rand_ccw_1998_2024.csv`  
 **Unidade de análise:** Estado e ano
 
 ### Variáveis
@@ -159,8 +181,8 @@ legislativos.
 ## Dataset 03: Verificação de antecedentes (RAND)
 
 **Fonte:** RAND State Firearm Law Database 6.0  
-**Período:** 2019 a 2024  
-**Arquivo processado:** `data/processed/rand_background_2019_2024.csv`  
+**Período:** 1998 a 2024 (2019 a 2024 até a semana 2)  
+**Arquivo processado:** `data/processed/rand_background_1998_2024.csv`  
 **Categoria:** `background checks`  
 **Subtipo:** `private sales : point of sale`  
 **Unidade de análise:** Estado e ano
@@ -199,11 +221,11 @@ A transformação utiliza uma aproximação anual das datas de vigência e ainda
 
 ## BLS: desemprego
 
-BLS LAUS, médias anuais estaduais de 2019–2024. `unemployment_rate` é porcentagem anual. Arquivo processado `data/processed/bls_unemployment_2019_2024.csv`: 300 estado-anos, sem duplicações ou ausência de taxa.
+BLS LAUS, médias anuais estaduais de 1998–2024. `unemployment_rate` é porcentagem anual. Arquivo processado `data/processed/bls_unemployment_1998_2024.csv`: 1.350 estado-anos, sem duplicações ou ausência de taxa.
 
 ## BEA: renda pessoal per capita
 
-BEA SAINC1, `Per capita personal income (dollars)`. `income_per_capita` é renda **nominal**, não renda mediana, nem ajustada pela inflação. Arquivo processado `data/processed/bea_income_2019_2024.csv`: 300 estado-anos, sem duplicações ou ausência.
+BEA SAINC1, `Per capita personal income (dollars)`. `income_per_capita` é renda **nominal**, não renda mediana, nem ajustada pela inflação. Como a inflação é a mesma para todos os estados, o efeito de ano do modelo a absorve. Arquivo processado `data/processed/bea_income_1998_2024.csv`: 1.350 estado-anos, sem duplicações ou ausência.
 
 ## Versão supervisionada V3
 
