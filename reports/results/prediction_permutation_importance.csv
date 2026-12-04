@@ -1,0 +1,15 @@
+,aumento_mae
+national_change_lag1,0.0133
+rate_lag1,0.01099
+national_rate_lag1,0.00243
+rate_lag2,0.00138
+restrictive_lag1,0.00131
+income_10k_lag1,0.00105
+permissive_lag1,0.00023
+background_longgun_lag1,0.0001
+ccw_may_issue_lag1,1e-05
+ccw_prohibited_lag1,0.0
+background_handgun_lag1,-3e-05
+ccw_permitless_lag1,-0.00028
+unemployment_lag1,-0.00204
+change_lag1,-0.00601

@@ -1,0 +1,4 @@
+modelo,MAE sem leis,MAE com leis,diferença,IC 95% baixo,IC 95% alto,estado-anos em que ajudou
+Ridge,0.8799,0.88,0.0001,-0.0004,0.0007,150
+Floresta aleatória,0.8808,0.8822,0.0014,-0.0035,0.0064,152
+Gradient boosting,0.893,0.8956,0.0026,-0.0027,0.0077,144
