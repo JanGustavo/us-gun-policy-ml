@@ -1,0 +1,11 @@
+modelo,entradas,MAE,RMSE,viés,n
+Ingênuo (repete t − 1),—,0.591,0.8322,-0.208,200
+Ridge,histórico,0.6161,0.8422,-0.2681,200
+Ridge,histórico + economia,0.6166,0.8528,-0.3842,200
+Ridge,histórico + economia + leis,0.6272,0.8624,-0.4042,200
+Gradient boosting,histórico,0.6511,0.8681,-0.2847,200
+Floresta aleatória,histórico,0.6623,0.8904,-0.3239,200
+Floresta aleatória,histórico + economia + leis,0.6798,0.9317,-0.3873,200
+Gradient boosting,histórico + economia + leis,0.6885,0.9466,-0.4481,200
+Floresta aleatória,histórico + economia,0.6961,0.9422,-0.3894,200
+Gradient boosting,histórico + economia,0.6969,0.9383,-0.441,200
