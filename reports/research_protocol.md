@@ -11,7 +11,11 @@ A hipótese inicial é que estados com mais registros de regras podem ter taxas 
 
 Para uma comparação menos desigual, integramos CDC, RAND, BLS (desemprego) e BEA (renda). O modelo usa regras, desemprego e renda do fim/ano anterior para estudar a taxa do ano seguinte, com diferenças fixas de estado e ano. Assim comparamos mudanças dentro do mesmo estado e consideramos parte das diferenças econômicas observadas. O modelo **não mede cultura** e não elimina todas as explicações alternativas. Veja [a análise inicial](association_results.md). Mesmo que exista associação, ela não demonstra que as leis causaram a diferença.
 
-## Experimento anterior: previsão
+## Segunda pergunta: previsão (notebooks 09 e 10)
+
+**As regras de armas ajudam a prever a taxa de homicídios de um estado no ano seguinte?** É a parte de previsão de uma variável alvo (T4 do roteiro). O alvo é a taxa do ano *t*; as entradas são o que se sabe no fim de *t − 1*: histórico de homicídios, economia e regras RAND. Dividimos por ano (treino 2001–2014, validação 2015–2018, teste 2019–2024) e comparamos Ridge, floresta aleatória e gradient boosting com e sem as leis, contra a referência de repetir a taxa do ano anterior. Método e resultados estão em [previsao_resultados.md](previsao_resultados.md).
+
+## Experimento anterior: previsão com 2019–2024
 
 **Informações sobre as leis de armas ajudam a prever a taxa de homicídios do ano seguinte nos estados americanos?**
 
